@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "skills": {
+    "1password": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "aa16a38fffa421c015df782f04683627d8dea573bb2edd1bf190aa69a135dc58"
+    },
+    "agent-browser": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/agent-browser",
+      "sourceType": "local",
+      "computedHash": "0eafe0971692cf8fcecb75f955595821452a835791d315db738f89ee49063a34"
+    },
+    "apple-notes": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "371c0a5c483e44e0718d1d991324b7198a317173a3507fc331cb4aa3d11ec2be"
+    },
+    "apple-reminders": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "4e29c2edc9ab2134376dfa37fad62bc66bb2186a8a18697c2d7d722307bf48ca"
+    },
+    "bear-notes": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "3bbe9a4ff745749e2f273cdded717a8a6901c9c94c298bd75aeb9977fdf69b11"
+    },
+    "blogwatcher": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "f74dd900af73d9e8887dde74d939a59b65229b6d05bf6abfcdaa0508e08fad8c"
+    },
+    "blucli": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "721e0c59582e1f35d9d6d7118870f7e5910036f7aadb0df77fb2e4709144f1da"
+    },
+    "bluebubbles": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "75c9497b1deeb97acbdbff067e0b01b26082c241eccc890ae274276050e1c518"
+    },
+    "brainstorming": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "8df9b47092524833138b58682d03f2e153a242e550d1693657afdbee0cc9cdb0"
+    },
+    "camsnap": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "fe845409d0fb9d0d44125829958c085b10c2af2f80aa3a3fd6933405af79da16"
+    },
+    "clawhub": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "39ecd276b845daa26201ee6d4e230958bf6307941cec7b134a00f2def1b20c27"
+    },
+    "coding-agent": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "7ca307d608657cf05bc97ab24f8fd4b7eb252e923966fa5cefc81a7aa612ead8"
+    },
+    "discord": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "92a82a8b558dce67a63b3815ef58d12d9bd6afe698340c44d9ee7b9461da5df9"
+    },
+    "dispatching-parallel-agents": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "e21044ae7496fc285f1df9ff3fb518a3a20bea6f5216c1f59f4987e12c769a0a"
+    },
+    "docx": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/anthropics-skills",
+      "sourceType": "local",
+      "computedHash": "6962db07127ee540a56e4677f65576d0727668a1d67f7da8bc978f10791c2bfe"
+    },
+    "eightctl": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "a99ace97db56aa9d5619ba7cc2e749278a05d7154b4add8b50be237d6fcf6578"
+    },
+    "executing-plans": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "2f709d1a2c7564f8ce6a9bb707e7f5451117ba80f8e8e2302662c29bc61246a6"
+    },
+    "finishing-a-development-branch": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "9edba9a38684c060fdc38290f640e1dc0c37de286723ac9be73bacacf7cd6f3d"
+    },
+    "frontend-design": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/anthropics-skills",
+      "sourceType": "local",
+      "computedHash": "063a0e6448123cd359ad0044cc46b0e490cc7964d45ef4bb9fd842bd2ffbca67"
+    },
+    "gemini": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "e55fc6c2095152b5d35029ac69a34a9d858b09cebe3b7b6469d8a42816640bee"
+    },
+    "gh-issues": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "72b21652b189695935e8989542bffa6b9374f3d2899b9a9768dc6c029143d3d1"
+    },
+    "gifgrep": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "bea65b55990bb65a95fe518102f33260bc17044fce1d91854177615f71236272"
+    },
+    "github": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "78c25ef4dbe70f5ec149b7a5d55aadd4b2cb1aa6246c0cfcea66d316bdb5b171"
+    },
+    "gog": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "e428c2ff5b716ac41da72c3218ddf494b0b47f1997f03d21677097d7f07fd12d"
+    },
+    "goplaces": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "733246a4bba4984113bfeb87129c544f88c921b273ccf91280a6e3e1217227b1"
+    },
+    "healthcheck": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "53ae8b581b83e4c222d332372e826d8524196641755ee432fffc72fcef50168e"
+    },
+    "himalaya": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "0d3baf6039b8f2d19266ec535b114cacca8a6ab1d288b8373a83b1a1585cefb8"
+    },
+    "imsg": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "8540b54fc8c989e0f7eb202e3192717cb11e62759f0ddbb3d4c4964938094bd7"
+    },
+    "mcporter": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "295be6858c69890f9566e849aade58e2d8db93c3ce49e11dba40b8ae33dd2419"
+    },
+    "model-usage": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "ba8e5a28704806436a891b140f42c794faaf1df5fcadc2f76d877f77d99facba"
+    },
+    "nano-pdf": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "5334fa859b3f536d58d1143fd794307ea3d020f436ae284caae98ed8b670d50d"
+    },
+    "node-connect": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "2ef4f36510e39d455d5c922fa19bf6b611451d3d0206607097a61a5e2448336c"
+    },
+    "notion": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "ad9238421952899e618c4fbe3e786029d41655e6f69fbe0c19e636ba8905a4bc"
+    },
+    "obsidian": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "17e940782ac1862b15a161fc7bd65e8c47c287792dfe2a746bb691f9f9c68556"
+    },
+    "openai-whisper": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "2f04fe7900baaecfdc63a978cb18239a1ba987497d7c6b85e578622ed6ea82b9"
+    },
+    "openai-whisper-api": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "f0b269ede097c57936e0893e48ca2a8a3d3f7b81e14ca2e1a21a3a2524f9d540"
+    },
+    "openhue": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "931ff98a9e3115f655d9949f6efc8f977cc1905e230ae789c8cbe541c6c1b7c0"
+    },
+    "oracle": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "23bf8a9697b6dba9e93d386dc7d886747c9785a3a8499f3605b228831e869def"
+    },
+    "ordercli": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "a220e038b283f28e33158b6cacce2cae563d38c69596031fa84a73025ebef6e3"
+    },
+    "pdf": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/anthropics-skills",
+      "sourceType": "local",
+      "computedHash": "cfbc539377088ca7e44a813b30c306327385bbd973cd7a721e1743f60837dd62"
+    },
+    "peekaboo": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "904404fca6618cbf0ccf87c1a18a40e779c5c6ddf46f6c59884cd8d3b0f07b9c"
+    },
+    "pptx": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/anthropics-skills",
+      "sourceType": "local",
+      "computedHash": "6b8b859d26f93aa059c9870d1ab76b44ab69e3d6757ce4a03cc94cb760888073"
+    },
+    "receiving-code-review": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "2760c85d4f4117b0006e7ba755f4bbd61f8f4c185f347999763c97f507274e30"
+    },
+    "remembering-conversations": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/episodic-memory",
+      "sourceType": "local",
+      "computedHash": "2a14fb2ba383270a6de1ea450d5d81d703a95f52d6521293d22bbe1ba0f93380"
+    },
+    "remotion-best-practices": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/remotion-skills",
+      "sourceType": "local",
+      "computedHash": "2f673b7710813ac07c71c0a54657f740078aec6585f15edf351494499e1f9ac3"
+    },
+    "requesting-code-review": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "246e65cd72a7e360987d94e6c61564ce6d71c6361d1784d529d70e4cbbe8522d"
+    },
+    "sag": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "c70c2f6008d81e98b30d331cb1dbd563561574428408664f289ddf2b2f206c19"
+    },
+    "session-logs": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "448d2ad5df2d8e7197f909436e2a7bad286edbed5ef265ae64ed64a84ba99f27"
+    },
+    "sherpa-onnx-tts": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "10783ad94b4df1f31668af96f6eb893f27f2abd7333a964df5113ac8a7979fb0"
+    },
+    "skill-creator": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "73b0cad4e0b65c7c29eff3f89f16a47033365637ff4d61503b44f7f5deceeff5"
+    },
+    "slack": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "c99ed5e9b78bd150e2c9ec59bbac178ce7f97885efd007821fac2b3442c3212a"
+    },
+    "songsee": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "b40f15c8c4b486c8e0559ffc249818a8509bb56bf956de6efc71faddf7d45e61"
+    },
+    "sonoscli": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "e1c45d3b5ff4982b721eb0eaad0fbfe6782c13412db1bb769ea7bc17e8a3c971"
+    },
+    "spotify-player": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "a40d4ba23f032f1931325cc80a220c0bdf07e6767b1c4103a88e3e9582109037"
+    },
+    "subagent-driven-development": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "a197f8e5fba5ea59013e1adbaa90dd42db35de8f074feca200c8038de584a83b"
+    },
+    "summarize": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "3d4b495c2e6071506ce5e57d4908eff37a3f5506d236f94836e0535c235f9b27"
+    },
+    "systematic-debugging": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "72e9ab72627e4fd8ed26a582e82309a98ecdc4f6e1c99418430ac05682c9e91d"
+    },
+    "test-driven-development": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "126f1ebf6ccd414f42544f6e83d8cc5adb089e1108eaffb7c400701e37eecd9f"
+    },
+    "things-mac": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "41108bcf14e132da6f3d822c2084a367b3494209fa1ff5c4c19cd6020bf2c7c0"
+    },
+    "tmux": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "d9c56ff5d25a0a8217eaedfb64b46c05dd20a2c0e0edae75f059ecb1d8833c08"
+    },
+    "trello": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "f860c437640e30a7c52b352c1ed1bb7e381fd9c0c72668718194bbe8e7c281e8"
+    },
+    "using-git-worktrees": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "52bbb4b6e80918e83e92a1514f3b3757712154c2a8a42de24919e48a794c54fc"
+    },
+    "using-superpowers": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "af9db85109491dbe11f36b13724835f0f03583a5e026bf496b3b257e27a3f753"
+    },
+    "verification-before-completion": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "9b446f0c7fe1cfb560b1d34439523b1a76d5f177290007b2c053a1c749a4a8ba"
+    },
+    "video-frames": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "a6ea4ac51aefcdc2c83b6fa2d6dc1c2a5026f581d86d27fa1ee6707a303d1451"
+    },
+    "voice-call": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "5468a126696b99614f7ce9bf1e80a8c59d5ae5078ec097c9fb9062eb5b57e145"
+    },
+    "wacli": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "755695ad55e28e03c211e018412ecae390f4a2bf73b75870f9c9a2d3b4d84457"
+    },
+    "weather": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "ad8e7e5220524b4d7380c41ffcd062a348b3410518bbf1eb4523c54363d00b51"
+    },
+    "writing-plans": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "bfaed11054ad8021c66860244e2d2e0d1eca483ae9f5fbfcb956e99c61f5c3d7"
+    },
+    "writing-skills": {
+      "source": "obra/superpowers",
+      "sourceType": "github",
+      "computedHash": "c0a92e629e39ea91b1f54da67a6aa92723008a8ef5b500c6de078f55485937c7"
+    },
+    "xlsx": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/anthropics-skills",
+      "sourceType": "local",
+      "computedHash": "efd0c8011cf0677d8075cf93867ecec804f9a8754a777e1d2fdb46197e9c247f"
+    },
+    "xurl": {
+      "source": "/Users/ropka/.cache/coding-agent-skill-sources/openclaw-openclaw-sparse",
+      "sourceType": "local",
+      "computedHash": "1aa3fee95c5fbcb0b0b98301a4058d6f67ec97c11b6d175178b8f3371e9236c3"
+    }
+  }
+}

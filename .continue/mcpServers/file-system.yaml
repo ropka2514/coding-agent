@@ -1,0 +1,10 @@
+name: File System MCP
+version: 0.0.2
+schema: v1
+mcpServers:
+  - name: File System
+    type: stdio
+    command: sh
+    args:
+      - -lc
+      - mcp-server-filesystem "$HOME"

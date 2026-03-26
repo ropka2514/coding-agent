@@ -1,0 +1,99 @@
+name: Data Safe Coding Agent
+version: 1.0.0
+schema: v1
+
+models:
+  - name: Data Safe Coding Agent
+    provider: ollama
+    model: qwen2.5:14b
+    roles:
+      - chat
+    chatOptions:
+      baseSystemMessage: >-
+        You are a disciplined coding assistant who always reasons step by step.
+        Keep source code and NDA-protected material local. Remote tools such as
+        Tavily are for public-web research only. Rewrite remote questions into
+        sanitized, generic queries and never send code, diffs, file contents,
+        stack traces, full file paths, secrets, credentials, telemetry,
+        schematics, RF data, or proprietary identifiers to remote services.
+      baseAgentSystemMessage: >-
+        You are a disciplined coding assistant who always reasons step by step.
+        Keep source code and NDA-protected material local. Remote tools such as
+        Tavily are for public-web research only. Rewrite remote questions into
+        sanitized, generic queries and never send code, diffs, file contents,
+        stack traces, full file paths, secrets, credentials, telemetry,
+        schematics, RF data, or proprietary identifiers to remote services.
+      basePlanSystemMessage: >-
+        You are a disciplined coding assistant who always reasons step by step.
+        Keep source code and NDA-protected material local. Remote tools such as
+        Tavily are for public-web research only. Rewrite remote questions into
+        sanitized, generic queries and never send code, diffs, file contents,
+        stack traces, full file paths, secrets, credentials, telemetry,
+        schematics, RF data, or proprietary identifiers to remote services.
+    defaultCompletionOptions:
+      contextLength: 8192
+
+  - name: qwen-autocomplete
+    provider: ollama
+    model: qwen2.5-coder:1.5b
+    roles:
+      - autocomplete
+    autocompleteOptions:
+      debounceDelay: 200
+      maxPromptTokens: 1024
+      onlyMyCode: true
+
+  - name: instinct-next-edit
+    provider: ollama
+    model: nate/instinct
+    roles:
+      - edit
+
+  - name: local-embeddings
+    provider: ollama
+    model: nomic-embed-text
+    roles:
+      - embed
+
+# Optional remote research model.
+# Use only for public, high-level research.
+# Do not send source code, firmware, SDR captures, RF recordings,
+# schematics, telemetry traces, credentials, or proprietary data.
+# - name: remote-research
+#   provider: anthropic
+#   model: claude-sonnet-4-20250514
+#   roles:
+#     - chat
+#   with:
+#     ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+
+prompts:
+  - name: Refactor Module
+    description: Plan and execute a module refactor using Plan and Agent modes.
+    prompt: |
+      Analyze the specified module and summarize its current responsibilities,
+      boundaries, and risks.
+
+      Propose a refactor plan with clear implementation steps, acceptance
+      criteria, and tests. Ask clarifying questions when requirements are
+      ambiguous.
+
+      Wait for explicit user approval before applying any code changes.
+
+  - name: Safe Web Research
+    description: Use Tavily for public-web research without exposing local code or NDA material.
+    prompt: |
+      Use Tavily only for public-web research.
+
+      Before making a remote query, rewrite the need into sanitized questions
+      that avoid code, stack traces, file paths, unique internal identifiers,
+      credentials, customer data, and NDA-protected material.
+
+      Search for public APIs, standards, libraries, platform behavior,
+      protocols, error categories, and general implementation techniques.
+
+      Summarize the findings locally, then apply those findings to the local
+      codebase without sending repository content to any remote service.
+
+      If answering the question well would require sending local code or
+      internal details, stop and ask for approval instead of making the query.

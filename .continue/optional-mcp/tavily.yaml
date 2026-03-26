@@ -1,0 +1,9 @@
+name: Web Search MCP
+version: 0.0.2
+schema: v1
+mcpServers:
+  - name: Tavily Research Only
+    type: stdio
+    command: mcp-remote
+    args:
+      - https://mcp.tavily.com/mcp
