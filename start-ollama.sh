@@ -42,10 +42,11 @@ if pgrep -f '^ollama serve$' >/dev/null 2>&1; then
 fi
 
 export OLLAMA_NO_CLOUD=1
-export OLLAMA_CONTEXT_LENGTH=8192
+export OLLAMA_CONTEXT_LENGTH=32768
 
 if [ "${mode}" = "background" ]; then
-  nohup ollama serve >/tmp/ollama-serve.log 2>&1 &
+  nohup ollama serve >/tmp/ollama-serve.log 2>&1 </dev/null &
+  disown || true
   echo "Started Ollama in the background. Log: /tmp/ollama-serve.log"
   exit 0
 fi

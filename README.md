@@ -17,6 +17,9 @@ telemetry traces, credentials, and other sensitive project material local.
 The Anthropic model is disabled by default and should only be used for
 high-level public research. Do not send code or sensitive project data to it.
 
+The primary local chat model is configured with a `32768` token context window
+to avoid premature context-limit failures during agent-mode workspace analysis.
+
 ## Rules, Prompt, and MCP
 
 - Rules live in `.continue/rules/`

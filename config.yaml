@@ -31,7 +31,7 @@ models:
         stack traces, full file paths, secrets, credentials, telemetry,
         schematics, RF data, or proprietary identifiers to remote services.
     defaultCompletionOptions:
-      contextLength: 8192
+      contextLength: 32768
 
   - name: qwen-autocomplete
     provider: ollama

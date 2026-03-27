@@ -75,7 +75,7 @@ install_prereqs() {
 
 export_ollama_runtime_env() {
   export OLLAMA_NO_CLOUD=1
-  export OLLAMA_CONTEXT_LENGTH=8192
+  export OLLAMA_CONTEXT_LENGTH=32768
 }
 
 ollama_server_running() {
